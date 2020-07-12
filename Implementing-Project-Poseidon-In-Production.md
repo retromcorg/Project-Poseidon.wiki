@@ -13,3 +13,6 @@ Plugins that directly scan and use data in the player data directory in the worl
 
 ## Player Data (Inventories, Positions) Conversion
 By default, Poseidon will convert player data from being saved under usernames to under UUIDs, similar to modern servers. This conversion allows for players to change their usernames on Mojangs website without losing their inventories, or positions. A player's data will be converted when they join, resaving their data under the appropriate UUID. The conversion process will affect a servers ability to change back to regular CraftBukkit or to another server software that doesn’t support Mojang UUIDs. If you are not sure if you will use Poseidon in the long term, you can disable UUID support in Poseidon.yml by setting _settings.save-playerdata-by-uuid_ in _poseidon.yml_ to false.
+
+## Issues And Bugs
+Please report any issues or bugs you have on the issues page or contact us through our Discord. We will be more than happy to assist with any issues.
